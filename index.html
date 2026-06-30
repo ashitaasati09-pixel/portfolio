@@ -22,12 +22,10 @@
 html{scroll-behavior:smooth}
 body{background:var(--navy);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden;cursor:none}
 
-/* CURSOR */
 .c-dot{width:9px;height:9px;background:var(--text);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:difference;will-change:transform}
 .c-ring{width:38px;height:38px;border:1px solid rgba(255,255,255,.28);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9998;transition:width .22s,height .22s;will-change:transform}
 .c-ring.big{width:56px;height:56px}
 
-/* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:26px 60px;transition:background .4s}
 nav.stuck{background:rgba(22,25,35,.94);backdrop-filter:blur(18px)}
 .logo{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--text)}
@@ -41,7 +39,6 @@ nav.stuck{background:rgba(22,25,35,.94);backdrop-filter:blur(18px)}
 .hire-pill{display:flex;align-items:center;gap:8px;padding:13px 30px;border:1px solid var(--border);border-radius:40px;background:var(--pill);color:var(--text);font-size:.88rem;font-weight:600;text-decoration:none;cursor:none;transition:background .25s,border-color .25s;position:relative}
 .hire-pill:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22)}
 
-/* HIRE DROPDOWN */
 .hire-dropdown{position:absolute;top:calc(100% + 14px);right:0;min-width:280px;background:#1e2235;border:1px solid var(--border);border-radius:12px;padding:20px 0 14px;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s;box-shadow:0 24px 64px rgba(0,0,0,.5)}
 .hire-dropdown.open{opacity:1;pointer-events:all;transform:translateY(0)}
 .hire-dropdown-head{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 20px 12px;border-bottom:1px solid var(--border);margin-bottom:8px}
@@ -52,7 +49,6 @@ nav.stuck{background:rgba(22,25,35,.94);backdrop-filter:blur(18px)}
 .hire-row-label{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
 .hire-row-val{font-size:.88rem;color:var(--text);font-weight:400}
 
-/* HERO */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 60px 60px;overflow:hidden}
 .bg-arcs{position:absolute;top:-120px;left:-120px;width:620px;height:620px;pointer-events:none;z-index:0;opacity:.055}
 .bg-arcs circle{fill:none;stroke:#fff;stroke-width:1}
@@ -92,13 +88,11 @@ nav.stuck{background:rgba(22,25,35,.94);backdrop-filter:blur(18px)}
 .soc-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
 .soc-btn:hover{background:rgba(255,255,255,.1);color:var(--text);border-color:rgba(255,255,255,.25);transform:scale(1.1)}
 
-/* SECTIONS */
 section{padding:100px 60px;border-top:1px solid var(--border)}
 .sec-eyebrow{display:flex;align-items:center;gap:12px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;font-weight:500}
 .sec-eyebrow::before{content:"||";font-size:.7rem;color:var(--muted);letter-spacing:.06em}
 .sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,4.5vw,3.8rem);font-weight:700;line-height:1.15;margin-bottom:60px}
 
-/* SERVICES */
 .srv-carousel{position:relative;overflow:hidden}
 .srv-track{display:flex;gap:22px;transition:transform .5s cubic-bezier(.4,0,.2,1)}
 .srv-card{flex:0 0 calc(33.333% - 16px);background:var(--card-bg);border:1px solid var(--border);padding:48px 36px 40px;min-height:340px;transition:background .3s,border-color .3s;cursor:none}
@@ -113,7 +107,6 @@ section{padding:100px 60px;border-top:1px solid var(--border)}
 .srv-dot{width:10px;height:10px;border-radius:50%;background:var(--border);border:none;cursor:none;transition:background .3s,transform .3s}
 .srv-dot.active{background:var(--text);transform:scale(1.2)}
 
-/* SKILLS */
 #skills{display:flex;gap:80px;align-items:flex-start}
 .skills-left{flex:0 0 380px}
 .skills-right{flex:1}
@@ -128,7 +121,6 @@ section{padding:100px 60px;border-top:1px solid var(--border)}
 .skills-resume-btn:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
 .skills-resume-btn svg{width:18px;height:18px}
 
-/* EDUCATION */
 #education{position:relative;overflow:hidden}
 #education::before{content:'';position:absolute;top:-200px;right:-200px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(139,159,212,.06) 0%,transparent 70%);pointer-events:none}
 .edu-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
@@ -167,7 +159,6 @@ section{padding:100px 60px;border-top:1px solid var(--border)}
 .edu-cgpa-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
 .edu-cgpa-val{font-size:.78rem;font-weight:600;color:var(--accent);white-space:nowrap}
 
-/* PROJECTS */
 #projects{padding:100px 60px;border-top:1px solid var(--border)}
 .proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .proj-card{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,background .3s,transform .3s}
@@ -186,7 +177,6 @@ section{padding:100px 60px;border-top:1px solid var(--border)}
 .proj-link span{font-size:.78rem;color:var(--muted);transition:color .2s;font-weight:500}
 .proj-link:hover span{color:var(--text)}
 
-/* CONTACT */
 #contact{padding:100px 60px;border-top:1px solid var(--border)}
 .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
 .contact-list{display:flex;flex-direction:column}
@@ -205,13 +195,11 @@ a.c-value:hover{color:var(--accent)}
 .contact-cta:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
 .contact-cta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* SCROLL TOP */
 .scroll-top{position:fixed;bottom:28px;right:28px;z-index:100;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--navy3);display:flex;align-items:center;justify-content:center;cursor:none;color:var(--muted);opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s,background .2s}
 .scroll-top.show{opacity:1;transform:none}
 .scroll-top:hover{background:rgba(255,255,255,.1);color:var(--text)}
 .scroll-top svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
 
-/* RESUME MODAL */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:500;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(8px)}
 .modal-overlay.open{opacity:1;pointer-events:all}
 .modal-box{background:#1e2235;border:1px solid var(--border);border-radius:16px;padding:36px;max-width:420px;width:90%;transform:scale(.95);transition:transform .3s}
@@ -250,7 +238,6 @@ a.c-value:hover{color:var(--accent)}
 <div class="c-dot" id="cdot"></div>
 <div class="c-ring" id="cring"></div>
 
-<!-- NAV -->
 <nav id="nav">
   <a href="#hero" class="logo">
     <div class="logo-gem"></div>
@@ -288,7 +275,6 @@ a.c-value:hover{color:var(--accent)}
   </div>
 </nav>
 
-<!-- HERO -->
 <section class="hero" id="hero" style="border-top:none">
   <svg class="bg-arcs" viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
     <circle cx="0" cy="0" r="180"/><circle cx="0" cy="0" r="270"/>
@@ -306,7 +292,7 @@ a.c-value:hover{color:var(--accent)}
       <span class="badge">JavaScript</span>
       <span class="badge">next.js/react</span>
     </div>
-    <a href="#" class="resume-btn" id="dlResume1">
+    <a href="Ashitaasati.resume (1).pdf" target="_blank" rel="noopener" class="resume-btn" id="dlResume1">
       Get Resume
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     </a>
@@ -322,7 +308,6 @@ a.c-value:hover{color:var(--accent)}
   </div>
 </section>
 
-<!-- SERVICES -->
 <section id="services">
   <div class="sec-eyebrow">My Services</div>
   <h2 class="sec-title">Service Provide For My Clients.</h2>
@@ -366,12 +351,11 @@ a.c-value:hover{color:var(--accent)}
   </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
   <div class="skills-left">
     <div class="sec-eyebrow">Special Skills</div>
     <h2 class="sec-title" style="margin-bottom:32px">My Special Skill Field Here.</h2>
-    <a href="#" class="skills-resume-btn" id="dlResume2">
+    <a href="Ashitaasati.resume (1).pdf" target="_blank" rel="noopener" class="skills-resume-btn" id="dlResume2">
       Get Resume
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     </a>
@@ -385,7 +369,6 @@ a.c-value:hover{color:var(--accent)}
   </div>
 </section>
 
-<!-- EDUCATION -->
 <section id="education">
   <div class="sec-eyebrow">Academic Journey</div>
   <h2 class="sec-title">Education &amp; Current Studies.</h2>
@@ -434,13 +417,11 @@ a.c-value:hover{color:var(--accent)}
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
   <div class="sec-eyebrow">My Work</div>
   <h2 class="sec-title">My Complete Projects.</h2>
   <div class="proj-grid">
 
-    <!-- PROJECT 01 — MESSENGER -->
     <div class="proj-card">
       <div class="proj-photo">
         <img src="images/messenger.jpeg" alt="Messenger App Screenshot">
@@ -462,7 +443,6 @@ a.c-value:hover{color:var(--accent)}
       </div>
     </div>
 
-    <!-- PROJECT 02 — CALCULATOR -->
     <div class="proj-card">
       <div class="proj-photo">
         <img src="images/calculator.jpeg" alt="Calculator App Screenshot">
@@ -484,7 +464,6 @@ a.c-value:hover{color:var(--accent)}
       </div>
     </div>
 
-    <!-- PROJECT 03 — QUIZ -->
     <div class="proj-card">
       <div class="proj-photo">
         <img src="images/quiz.jpeg" alt="Quiz App Screenshot">
@@ -506,7 +485,6 @@ a.c-value:hover{color:var(--accent)}
       </div>
     </div>
 
-    <!-- PROJECT 04 — GALLERY -->
     <div class="proj-card">
       <div class="proj-photo">
         <img src="images/modal.jpeg" alt="Modern Photo Gallery Screenshot">
@@ -528,10 +506,30 @@ a.c-value:hover{color:var(--accent)}
       </div>
     </div>
 
+    <div class="proj-card">
+      <div class="proj-photo">
+        <img src="images/simple-blog.jpeg" alt="SimpleBlog App Screenshot">
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">Project 05</div>
+        <div class="proj-title">SimpleBlog</div>
+        <div class="proj-desc">A full-stack Next.js &amp; MongoDB blogging platform with a custom admin panel, rich text editing, search, and pagination. Clean, fast, and built for everyday writing.</div>
+        <div class="proj-links">
+          <a href="https://github.com/ashitaasati09-pixel/simple-blog" target="_blank" rel="noopener" class="proj-link">
+            <svg width="14" height="14" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://simple-blog-ten-pied.vercel.app/" target="_blank" rel="noopener" class="proj-link">
+            <svg width="14" height="14" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Live Demo</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="sec-eyebrow">Get In Touch</div>
   <h2 class="sec-title">Let's Work Together.</h2>
@@ -562,29 +560,12 @@ a.c-value:hover{color:var(--accent)}
   </div>
 </section>
 
-<!-- SCROLL TOP -->
 <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
   <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
 
-<!-- RESUME MODAL -->
-<div class="modal-overlay" id="resumeModal">
-  <div class="modal-box">
-    <div class="modal-title">Get My Resume</div>
-    <div class="modal-sub">Download Ashita Asati's latest resume — updated with all skills, education, and experience.</div>
-    <a href="Ashitaasati_resume.pdf" download="Ashita_Asati_Resume.pdf" class="modal-dl-btn">
-      <div class="modal-dl-left">
-        <div class="modal-dl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
-        <div><div class="modal-dl-name">Ashita_Asati_Resume.pdf</div><div class="modal-dl-size">PDF Document</div></div>
-      </div>
-      <div class="modal-dl-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
-    </a>
-    <button class="modal-close" id="modalClose">Close</button>
-  </div>
-</div>
-
 <script>
-/* CUSTOM CURSOR */
+
 const dot=document.getElementById('cdot'),ring=document.getElementById('cring');
 let mx=0,my=0,rx=0,ry=0;
 document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx-4.5}px,${my-4.5}px)`;});
@@ -594,13 +575,11 @@ document.querySelectorAll('a,button,.srv-card,.badge,.skill-item,.edu-card,.edu-
   el.addEventListener('mouseleave',()=>ring.classList.remove('big'));
 });
 
-/* STICKY NAV + SCROLL TOP */
 window.addEventListener('scroll',()=>{
   document.getElementById('nav').classList.toggle('stuck',scrollY>40);
   document.getElementById('scrollTop').classList.toggle('show',scrollY>300);
 });
 
-/* TYPING EFFECT */
 const roles=['UI/UX Designer.','Web Developer.','Full Stack Developer.','Problem Solver.'];
 let ri=0,ci=0,del=false;
 const tel=document.getElementById('typed');
@@ -614,7 +593,6 @@ function type(){
 }
 type();
 
-/* SERVICE CAROUSEL */
 const track=document.getElementById('srvTrack');
 const sdots=document.querySelectorAll('.srv-dot');
 let slide=0;
@@ -627,7 +605,6 @@ function goSlide(n){
 sdots.forEach(d=>d.addEventListener('click',()=>goSlide(+d.dataset.slide)));
 setInterval(()=>goSlide((slide+1)%2),4000);
 
-/* SKILLS ANIMATION */
 const sObs=new IntersectionObserver(entries=>{
   entries.forEach(e=>{
     if(e.isIntersecting){
@@ -640,7 +617,6 @@ const sObs=new IntersectionObserver(entries=>{
 },{threshold:.2});
 sObs.observe(document.getElementById('skillsRight'));
 
-/* EDUCATION REVEAL */
 const eduObs=new IntersectionObserver(entries=>{
   entries.forEach(e=>{
     if(e.isIntersecting){
@@ -653,20 +629,11 @@ const eduObs=new IntersectionObserver(entries=>{
 },{threshold:.1});
 eduObs.observe(document.getElementById('eduTimeline'));
 
-/* HIRE ME DROPDOWN */
 const hireBtn=document.getElementById('hireBtn'),hireDrop=document.getElementById('hireDropdown');
 hireBtn.addEventListener('click',e=>{e.stopPropagation();hireDrop.classList.toggle('open');});
 document.addEventListener('click',()=>hireDrop.classList.remove('open'));
 hireDrop.addEventListener('click',e=>e.stopPropagation());
 
-/* RESUME MODAL */
-const modal=document.getElementById('resumeModal');
-function openModal(e){e.preventDefault();modal.classList.add('open');}
-document.getElementById('dlResume1').addEventListener('click',openModal);
-document.getElementById('dlResume2').addEventListener('click',openModal);
-document.getElementById('modalClose').addEventListener('click',()=>modal.classList.remove('open'));
-modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open');});
 </script>
 </body>
 </html>
-
